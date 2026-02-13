@@ -1,0 +1,75 @@
+body{
+    margin:0;
+    font-family:"Poppins","Rubik",;
+    color:black;
+    background-image: url(https://img.freepik.com/premium-photo/maldives-islands-top-view-from-airplane-window-with-airplane-s-wing-perfect-travel-wallpaper_663265-2655.jpg);
+    background-size:cover;
+    background-image:center;
+
+}
+header{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding:30px 10px;
+}
+.navbar li{
+    list-style-type:none;
+    display:inline-block;
+    padding:0 30px;
+
+}
+.navbar li a:hover{
+    color:white;
+}
+li,a,button{
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 17px;
+    color:black;
+}
+.sign-btn{
+    border:2px solid rgb(79, 77, 77);
+    padding:5px 10px 5px 10px;
+    border-radius:11%;
+}
+.left-container{
+    float:left;
+    width:50%;
+
+}
+.left-content{
+    margin-left:130px;
+    margin-top:90px;
+}
+.left-content h4{
+    font-weight: 400;
+    font-size:17px;
+
+}
+.left-content h1{
+    font-size:4.632663rem;
+    font-weight:700;
+    color:#181e4b;
+    margin-bottom:1.8rem;
+
+}
+.contact-btn{
+    padding:10px 20px 10px 20px;
+    color:white;
+    background:rgb(2, 69, 144);
+    border-radius: 10%;
+
+}
+.booking-btn{
+    padding:10px 20px 10px 20px;
+    color:white;
+    background:rgb(2, 69, 144);
+    border-radius: 10%;
+}
+.btn-grp{
+    display:flex;
+    flex-direction:row;
+    gap:10%;
+    
+}
